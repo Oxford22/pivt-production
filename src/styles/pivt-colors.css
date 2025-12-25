@@ -1,0 +1,278 @@
+/**
+ * PIVT High-Legibility Color System
+ * 
+ * CSS Custom Properties for consistent color usage across the app
+ * 
+ * Design Principles:
+ * 1. High contrast between text and backgrounds (WCAG AA compliant)
+ * 2. Consistent semantic meaning across all components
+ * 3. Subtle backgrounds with bold accent colors
+ * 4. Clear visual hierarchy
+ */
+
+:root {
+  /* ============================================
+   * PRIMARY SEMANTIC COLORS
+   * Bold, high contrast for primary elements
+   * ============================================ */
+  
+  /* Deal - Blue (Primary Focus) */
+  --pivt-deal: #2563EB;
+  --pivt-deal-bg: #EFF6FF;
+  --pivt-deal-hover: #1D4ED8;
+  --pivt-deal-light: #DBEAFE;
+  
+  /* Party - Purple (WHO) */
+  --pivt-party: #7C3AED;
+  --pivt-party-bg: #F5F3FF;
+  --pivt-party-hover: #6D28D9;
+  --pivt-party-light: #EDE9FE;
+  
+  /* Document - Green (WHAT) */
+  --pivt-document: #059669;
+  --pivt-document-bg: #ECFDF5;
+  --pivt-document-hover: #047857;
+  --pivt-document-light: #D1FAE5;
+  
+  /* Money - Gold/Amber (HOW MUCH) */
+  --pivt-money: #D97706;
+  --pivt-money-bg: #FFFBEB;
+  --pivt-money-hover: #B45309;
+  --pivt-money-light: #FEF3C7;
+  
+  /* Problem - Red (ATTENTION) */
+  --pivt-problem: #DC2626;
+  --pivt-problem-bg: #FEF2F2;
+  --pivt-problem-hover: #B91C1C;
+  --pivt-problem-light: #FEE2E2;
+  
+  /* Metric - Cyan */
+  --pivt-metric: #0891B2;
+  --pivt-metric-bg: #ECFEFF;
+  --pivt-metric-hover: #0E7490;
+  --pivt-metric-light: #CFFAFE;
+  
+  /* Action - Indigo */
+  --pivt-action: #4F46E5;
+  --pivt-action-bg: #EEF2FF;
+  --pivt-action-hover: #4338CA;
+  --pivt-action-light: #E0E7FF;
+  
+  /* ============================================
+   * STATUS COLORS
+   * For indicating state and progress
+   * ============================================ */
+  
+  /* Success */
+  --pivt-success: #059669;
+  --pivt-success-bg: #ECFDF5;
+  --pivt-success-light: #D1FAE5;
+  
+  /* Warning */
+  --pivt-warning: #D97706;
+  --pivt-warning-bg: #FFFBEB;
+  --pivt-warning-light: #FEF3C7;
+  
+  /* Error */
+  --pivt-error: #DC2626;
+  --pivt-error-bg: #FEF2F2;
+  --pivt-error-light: #FEE2E2;
+  
+  /* Info */
+  --pivt-info: #2563EB;
+  --pivt-info-bg: #EFF6FF;
+  --pivt-info-light: #DBEAFE;
+  
+  /* ============================================
+   * PE RATING COLORS
+   * Investment quality indicators
+   * ============================================ */
+  
+  /* Elite (80+) */
+  --pivt-pe-elite: #059669;
+  --pivt-pe-elite-bg: #ECFDF5;
+  
+  /* Strong (60-79) */
+  --pivt-pe-strong: #65A30D;
+  --pivt-pe-strong-bg: #F7FEE7;
+  
+  /* Acceptable (40-59) */
+  --pivt-pe-acceptable: #EAB308;
+  --pivt-pe-acceptable-bg: #FEFCE8;
+  
+  /* Weak (20-39) */
+  --pivt-pe-weak: #F97316;
+  --pivt-pe-weak-bg: #FFF7ED;
+  
+  /* Danger (<20) */
+  --pivt-pe-danger: #DC2626;
+  --pivt-pe-danger-bg: #FEF2F2;
+  
+  /* ============================================
+   * NEUTRAL COLORS
+   * For backgrounds, borders, and text
+   * ============================================ */
+  
+  /* Backgrounds */
+  --pivt-bg-primary: #FFFFFF;
+  --pivt-bg-secondary: #FAFAFA;
+  --pivt-bg-tertiary: #F5F5F5;
+  
+  /* Borders */
+  --pivt-border: #E5E7EB;
+  --pivt-border-strong: #D1D5DB;
+  --pivt-border-subtle: #F3F4F6;
+  
+  /* Text - High Contrast */
+  --pivt-text-primary: #111827;
+  --pivt-text-secondary: #4B5563;
+  --pivt-text-muted: #9CA3AF;
+  --pivt-text-inverse: #FFFFFF;
+  
+  /* ============================================
+   * SHADOWS
+   * For elevation and depth
+   * ============================================ */
+  
+  --pivt-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --pivt-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --pivt-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --pivt-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --pivt-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  /* ============================================
+   * ANIMATION
+   * For transitions and motion
+   * ============================================ */
+  
+  --pivt-transition-fast: 150ms;
+  --pivt-transition-normal: 200ms;
+  --pivt-transition-slow: 300ms;
+  --pivt-ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+  --pivt-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* ============================================
+ * UTILITY CLASSES
+ * Quick access to common color patterns
+ * ============================================ */
+
+/* Semantic backgrounds */
+.bg-pivt-deal { background-color: var(--pivt-deal-bg); }
+.bg-pivt-party { background-color: var(--pivt-party-bg); }
+.bg-pivt-document { background-color: var(--pivt-document-bg); }
+.bg-pivt-money { background-color: var(--pivt-money-bg); }
+.bg-pivt-problem { background-color: var(--pivt-problem-bg); }
+
+/* Semantic text colors */
+.text-pivt-deal { color: var(--pivt-deal); }
+.text-pivt-party { color: var(--pivt-party); }
+.text-pivt-document { color: var(--pivt-document); }
+.text-pivt-money { color: var(--pivt-money); }
+.text-pivt-problem { color: var(--pivt-problem); }
+
+/* Semantic borders */
+.border-pivt-deal { border-color: var(--pivt-deal); }
+.border-pivt-party { border-color: var(--pivt-party); }
+.border-pivt-document { border-color: var(--pivt-document); }
+.border-pivt-money { border-color: var(--pivt-money); }
+.border-pivt-problem { border-color: var(--pivt-problem); }
+
+/* Status backgrounds */
+.bg-pivt-success { background-color: var(--pivt-success-bg); }
+.bg-pivt-warning { background-color: var(--pivt-warning-bg); }
+.bg-pivt-error { background-color: var(--pivt-error-bg); }
+.bg-pivt-info { background-color: var(--pivt-info-bg); }
+
+/* Status text */
+.text-pivt-success { color: var(--pivt-success); }
+.text-pivt-warning { color: var(--pivt-warning); }
+.text-pivt-error { color: var(--pivt-error); }
+.text-pivt-info { color: var(--pivt-info); }
+
+/* PE Rating colors */
+.text-pivt-pe-elite { color: var(--pivt-pe-elite); }
+.text-pivt-pe-strong { color: var(--pivt-pe-strong); }
+.text-pivt-pe-acceptable { color: var(--pivt-pe-acceptable); }
+.text-pivt-pe-weak { color: var(--pivt-pe-weak); }
+.text-pivt-pe-danger { color: var(--pivt-pe-danger); }
+
+/* ============================================
+ * CARD STYLES
+ * Pre-built card patterns
+ * ============================================ */
+
+.pivt-card {
+  background-color: var(--pivt-bg-primary);
+  border: 2px solid var(--pivt-border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  transition: all var(--pivt-transition-normal) var(--pivt-ease-out);
+}
+
+.pivt-card:hover {
+  box-shadow: var(--pivt-shadow-md);
+  transform: scale(1.02);
+}
+
+.pivt-card:active {
+  transform: scale(0.98);
+}
+
+.pivt-card--deal {
+  background-color: var(--pivt-deal-bg);
+  border-color: var(--pivt-deal);
+}
+
+.pivt-card--party {
+  background-color: var(--pivt-party-bg);
+  border-color: var(--pivt-party);
+}
+
+.pivt-card--document {
+  background-color: var(--pivt-document-bg);
+  border-color: var(--pivt-document);
+}
+
+.pivt-card--money {
+  background-color: var(--pivt-money-bg);
+  border-color: var(--pivt-money);
+}
+
+.pivt-card--problem {
+  background-color: var(--pivt-problem-bg);
+  border-color: var(--pivt-problem);
+}
+
+/* ============================================
+ * PROBLEM PULSE ANIMATION
+ * Gentle pulsing for attention
+ * ============================================ */
+
+@keyframes pivt-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.15);
+  }
+}
+
+.pivt-pulse {
+  animation: pivt-pulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+ * FADE EFFECT FOR SEARCH
+ * Items fade to 30% when not matching search
+ * ============================================ */
+
+.pivt-faded {
+  opacity: 0.3;
+  transition: opacity var(--pivt-transition-normal) var(--pivt-ease-out);
+}
+
+.pivt-highlighted {
+  ring: 2px;
+  ring-offset: 2px;
+}

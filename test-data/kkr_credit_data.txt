@@ -1,0 +1,73 @@
+# KKR Private Credit - Project LANTERN (Synthetic Test Data)
+
+## Deal: Evergreen Compliance Software, Inc. ("ECS")
+
+### Executive Summary
+- Proposed: $450mm senior secured unitranche term loan + $50mm RCF + $25mm DDTL
+- Borrower: Evergreen Compliance Software, Inc. (GRC SaaS serving ~1,250 regulated financial institutions)
+- Revenue mix: ~88% subscription (high retention, recurring)
+- Pricing: SOFR (0.50% floor) + 6.00% (unitranche/DDTL); RCF at SOFR + 4.50%
+- OID: 2.00%; Upfront fee: 1.00%
+- Leverage: ~5.5x closing net leverage
+- Recommendation: Proceed to final docs
+
+### Transaction Overview
+| Field | Value |
+|-------|-------|
+| Borrower | Evergreen Compliance Software, Inc. ("ECS") |
+| Sponsor | HarborBridge Capital Partners (fictional) |
+| Use of proceeds | Refinancing + incremental capacity for add-on acquisitions |
+| Closing date (target) | 13 Feb 2026 |
+| Facility package | Unitranche TL $450mm; RCF $50mm; DDTL $25mm |
+| Maturity | 7-year; 1.0% p.a. amortization on unitranche (commencing 2027); bullet at maturity |
+| Call protection | 102/101/100 (months 0-12 / 13-24 / thereafter) |
+
+### Facilities
+| Facility | Amount | Rate | Terms |
+|----------|--------|------|-------|
+| Revolving Credit Facility | $50mm | SOFR + 4.50% | 5-year maturity; 0.375% unused fee; swingline and L/C sublimits |
+| Unitranche Term Loan | $450mm | SOFR (0.50% floor) + 6.00% | 7-year maturity; 1.0% p.a. amortization commencing 2027; bullet at maturity |
+| Delayed Draw Term Loan | $25mm | Same as unitranche | Available for 12 months post-close for add-on acquisitions |
+
+### Economics
+| Term | Value |
+|------|-------|
+| OID | 2.00% on funded amounts |
+| Upfront fee | 1.00% of total commitments, payable at closing |
+| Call protection | 102/101/100 (months 0-12 / 13-24 / thereafter) |
+| Default interest | +2.00% during an event of default |
+
+### Key Operating Metrics (Q3 2025A)
+| Metric | Value |
+|--------|-------|
+| Ending ARR | $412mm |
+| Net revenue retention | 122% |
+| Gross margin | 79.0% |
+| Logo churn (annualized) | 7.1% |
+
+### Financial Summary ($mm)
+| Metric | 2024A | LTM Sep-25A | 2026E | 2027E | 2028E |
+|--------|-------|-------------|-------|-------|-------|
+| Revenue | 410 | 468 | 550 | 610 | 675 |
+| EBITDA | 92 | 107 | 140 | 160 | 180 |
+| EBITDA margin | 22.4% | 22.9% | 25.5% | 26.2% | 26.7% |
+| Unlevered FCF | 74 | 86 | 112 | 127 | 142 |
+
+### Security & Covenants
+| Term | Summary |
+|------|---------|
+| Collateral | First-priority lien on substantially all assets, subject to customary exclusions |
+| Financial covenants | Springing net leverage and FCCR when revolver usage exceeds 35% for 5 consecutive business days |
+| Minimum liquidity | Unrestricted cash + revolver availability >= $25mm at all times |
+
+### Key Risks and Mitigants
+1. Customer churn in small cohorts: Ongoing investment in onboarding; usage-based health scoring
+2. Execution risk on add-on acquisitions: DDTL availability subject to pro forma covenant compliance
+3. Cybersecurity and regulatory expectations: SOC2 evidence and penetration testing required as closing conditions
+4. Interest rate volatility: SOFR floor provides yield protection; solid FCF conversion
+
+### Reporting Requirements
+- Monthly within 30 days
+- Quarterly within 45 days
+- Annual audited within 90 days
+- Governing law: New York

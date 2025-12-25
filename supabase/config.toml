@@ -1,0 +1,214 @@
+project_id = "ehejccejznfllrighkot"
+
+[functions.tax-form-wizard]
+verify_jwt = true
+
+[functions.submit-kyc-pii]
+verify_jwt = true
+
+[functions.retrieve-kyc-pii]
+verify_jwt = true
+
+[functions.generate-deal-insights]
+verify_jwt = true
+
+[functions.set-canonical-metrics]
+verify_jwt = true
+
+[functions.conflict-detection]
+verify_jwt = true
+
+[functions.fraud-scoring]
+verify_jwt = true
+
+[functions.vdr-webhook]
+verify_jwt = false
+
+[functions.ironclad-sync]
+verify_jwt = true
+
+[functions.daily-sanctions-screen]
+verify_jwt = true
+
+[functions.modern-treasury-orchestrator]
+verify_jwt = true
+
+[functions.ai-assistant]
+verify_jwt = true
+
+[functions.command-processor]
+verify_jwt = false
+
+[functions.newton-ai]
+verify_jwt = true
+
+[functions.newton-intelligence]
+verify_jwt = true
+
+[functions.newton-demo]
+verify_jwt = false
+
+[functions.revalidate-document]
+verify_jwt = true
+
+[functions.agent-executor]
+verify_jwt = true
+
+[functions.generate-newton-logo]
+verify_jwt = false
+
+[functions.extract-document-data]
+verify_jwt = true
+
+[functions.process-deal-documents]
+verify_jwt = true
+
+[functions.detect-discrepancies]
+verify_jwt = true
+
+[functions.ontology-ai]
+verify_jwt = true
+
+[functions.execute-disbursement]
+verify_jwt = true
+
+[functions.autonomous-resolve]
+verify_jwt = true
+
+[functions.predict-issues]
+verify_jwt = true
+
+[functions.palantir-foundry]
+verify_jwt = true
+
+[functions.mcp-query]
+verify_jwt = false
+
+[functions.modern-treasury-proxy]
+verify_jwt = true
+
+[functions.carta-sync]
+verify_jwt = true
+
+[functions.jpmorgan-payments]
+verify_jwt = true
+
+[functions.alloy-orchestration]
+verify_jwt = true
+
+[functions.bai2-reconciliation]
+verify_jwt = true
+
+[functions.palantir-aip-agent]
+verify_jwt = true
+
+[functions.compute-funds-flow]
+verify_jwt = true
+
+[functions.tax-withholding-engine]
+verify_jwt = true
+
+[functions.continuous-ofac-screening]
+verify_jwt = true
+
+[functions.earnout-calculator]
+verify_jwt = true
+
+[functions.waterfall-engine]
+verify_jwt = true
+
+[functions.payment-saga]
+verify_jwt = true
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.aip-logic-orchestrator]
+verify_jwt = true
+
+[functions.closing-prediction]
+verify_jwt = true
+
+[functions.document-compare]
+verify_jwt = true
+
+[functions.network-intelligence]
+verify_jwt = true
+
+[functions.wire-monitoring]
+verify_jwt = true
+
+[functions.regulatory-feed]
+verify_jwt = true
+
+[functions.compliance-remediation]
+verify_jwt = true
+
+[functions.lp-performance]
+verify_jwt = true
+
+[functions.simulation-engine]
+verify_jwt = true
+
+[functions.calculate-waterfall]
+verify_jwt = true
+
+[functions.calculate-tax-withholding]
+verify_jwt = true
+
+[functions.detect-payment-blockers]
+verify_jwt = true
+
+[functions.validate-deal-data]
+verify_jwt = true
+
+[functions.audit-logger]
+verify_jwt = true
+
+[functions.rate-limiter]
+verify_jwt = false
+
+[functions.aip-document-intelligence]
+verify_jwt = true
+
+[functions.autonomous-document-collector]
+verify_jwt = true
+
+[functions.semantic-cross-verify]
+verify_jwt = true
+
+[functions.vdr-intelligence]
+verify_jwt = true
+
+[functions.ontology-requirements]
+verify_jwt = true
+
+[functions.cap-table-reconciliation]
+verify_jwt = true
+
+[functions.intelligent-waterfall]
+verify_jwt = true
+
+[functions.waterfall-impact-analyzer]
+verify_jwt = true
+
+[functions.covenant-extraction]
+verify_jwt = true
+
+[functions.deal-graph-engine]
+verify_jwt = true
+
+[functions.banking-verification]
+verify_jwt = true
+
+[functions.compliance-engine]
+verify_jwt = true
+
+[functions.compliance-report]
+verify_jwt = true
+
+[functions.compliance-intelligence]
+verify_jwt = true
+
+[functions.detect-metric-discrepancies]
+verify_jwt = true

@@ -1,0 +1,33 @@
+# OpenAI M&A - LOI Summary (Synthetic Test Data)
+
+## Project ATLAS (Synthetic)
+Disclaimer: synthetic and fictional; for testing only.
+
+## Parties
+- Buyer: OpenAI ("Buyer")
+- Seller: Shareholders of SentinelOps, Inc. (fictional) ("Company")
+
+## Key Economic Terms
+| Term | Summary |
+|------|---------|
+| Transaction | 100% acquisition via merger; Buyer to acquire all outstanding shares |
+| Enterprise Value | $2,100mm (subject to customary adjustments) |
+| Net cash/(debt) | Assumes net cash of $40mm at closing; purchase price adjusted dollar-for-dollar for net debt variance |
+| Consideration | 30% cash / 70% Buyer equity (synthetic) |
+| Retention pool | $120mm in Buyer equity awards, allocated to key employees; subject to 4-year vesting with 1-year cliff |
+| Management rollover | Selected executives to roll a portion of proceeds into Buyer equity; terms to be negotiated |
+
+## Timeline and Exclusivity
+- Exclusivity: 30 days from LOI signature, subject to good-faith progress on diligence and definitive documentation
+- Target signing: within ~45-60 days of LOI, subject to completion of diligence and approvals
+- Target closing: as soon as practicable following signing, subject to customary closing conditions and any required consents
+
+## Conditions and Other Terms
+| Term | Summary |
+|------|---------|
+| Due diligence | Financial, legal, tax, HR, product/technology, cybersecurity and privacy diligence satisfactory to Buyer |
+| Definitive agreement | Customary representations, warranties, covenants, closing conditions, and indemnification framework (if applicable) |
+| Regulatory | Standard competition and regulatory review as required; parties to cooperate on filings |
+| Confidentiality | Parties to adhere to NDA; no public announcement without mutual consent (except as required by law) |
+| Expenses | Each party bears its own expenses, except as otherwise agreed in definitive agreements |
+| Governing law | New York (synthetic) |

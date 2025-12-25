@@ -1,0 +1,1 @@
+COMMENT ON TABLE public.kyc_data IS 'KYC and compliance verification data';
